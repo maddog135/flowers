@@ -1,3 +1,3 @@
 # flowers
-This is my document. 
-Hello world.
+
+This is my document. Hello world.
